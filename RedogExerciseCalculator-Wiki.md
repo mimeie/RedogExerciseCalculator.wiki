@@ -1,4 +1,4 @@
-# Installation
+# Installation & Nutzung
 Voraussetzung: Benötigt eine aktuelle Excel Version (mindestens 2013)
 
 # Deinstallation
